@@ -1,0 +1,14 @@
+# IDE
+.idea/
+.vscode/
+
+# Application config (contains credentials)
+src/main/resources/application.properties
+
+# Build output
+target/
+*.jar
+
+# OS
+.DS_Store
+Thumbs.db
