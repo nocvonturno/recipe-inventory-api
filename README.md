@@ -95,6 +95,16 @@ docker run -p 8091:8091 \
 | PUT | `/tags/{id}` | Update a tag |
 | DELETE | `/tags/{id}` | Delete a tag |
 
+### Notes
+
+| Method | Path | Description |
+|--------|------|-------------|
+| GET | `/notes` | List all notes (paginated) |
+| GET | `/notes/{id}` | Get note by ID |
+| POST | `/notes` | Create a new note |
+| PUT | `/notes/{id}` | Update a note |
+| DELETE | `/notes/{id}` | Delete a note |
+
 ### Images
 
 | Method | Path | Description |
